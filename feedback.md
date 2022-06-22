@@ -1,5 +1,7 @@
 #Add wiki page
 content1\n--------------------------------------\n
 #Add wiki page
+content1\n--------------------------------------\n
+#Add wiki page
 content1#Add wiki page
 content1
